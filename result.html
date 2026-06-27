@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="card"><h1>Quiz Complete</h1>
+<p id="score"></p><a class="btn" href="index.html">Play Again</a></div>
+<script>
+document.getElementById('score').textContent='Score: '+(localStorage.score||0)+' / '+(localStorage.total||0);
+</script></body></html>
